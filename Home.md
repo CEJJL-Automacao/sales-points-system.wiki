@@ -1,1 +1,1 @@
-@github.com/CEJJL-Automacao/sales-points-system.git
+`git remote set-url origin https://lucasgls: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@github.com/CEJJL-Automacao/sales-points-system.git`
