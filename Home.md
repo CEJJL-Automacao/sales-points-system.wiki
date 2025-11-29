@@ -1,0 +1,1 @@
+@github.com/CEJJL-Automacao/sales-points-system.git
