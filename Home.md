@@ -1,3 +1,7 @@
+# 📄 Documentação Sales Points System
+
+Esta é a base de conhecimento oficial do projeto.
+
 ## 📚 Conteúdo Disponível
 
 ### 🆘 Suporte e Infraestrutura
