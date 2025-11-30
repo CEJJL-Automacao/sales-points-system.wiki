@@ -1,4 +1,4 @@
-## 🔐 Troubleshooting: Autenticação e Erro 403 (Permission Denied)
+## ✅ Resolução: Autenticação e Erro 403 (Permission Denied)
 Este guia documenta como resolver problemas de permissão ao tentar enviar código (git push) para o repositório.
 
 ### 1. O Problema (Sintoma)
